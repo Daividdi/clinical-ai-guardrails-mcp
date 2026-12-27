@@ -1,0 +1,10 @@
+Paciente: Marina Exemplo
+Data de nascimento: 12/03/1984
+Prontuário: PRT-77821
+CPF: 390.533.447-05
+CNS: 123456789010000
+CRM/SP 123456
+Telefone: (11) 98888-7777
+E-mail: marina.exemplo@example.test
+
+Avaliação: tosse leve há três dias, sem febre. Manter cuidado de suporte e revisar as orientações anteriores de curativo com a enfermagem.
